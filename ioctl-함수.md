@@ -1,6 +1,10 @@
 https://butter-shower.tistory.com/32?category=715664
+
 http://pureguy.egloos.com/208049/
+
 https://sunrinjuntae.tistory.com/123
+
+-----
 
 ioctl : in/out control 의 줄임말
 
