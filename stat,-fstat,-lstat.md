@@ -61,29 +61,31 @@ struct stat {
 1.
 
 ```c
-int get_file_length( char *fn )
+#include <stdio.h>
+#include <stdlib.h>
+#include <unistd.h>
+#include <sys/types.h>
+#include <sys/stat.h>
 
+int main(int ac, char **av)
 {
 
     struct stat sbuf;
     int   len;
 
-    if( stat( fn, &sbuf ) )
+    if( stat(av[1], &sbuf ) )
     {
-       printf("File %s stat error\n", fn );
+       printf("File %s stat error\n", av[1] );
         len = 0;
     }
     else
-    {
-        printf("File size = %d\n", sbuf.st_size );
-
-        len = sbuf.st_size;
-    }
-
-    return len;
-
+        printf("time of last change = %ld\n", sbuf.st_ctime ); // 파일이 언제 마지막으로 수정됐는지
+    return (0);
 }
 ```
+**결과**<br/>
+![결과임](https://postfiles.pstatic.net/MjAyMTA2MjFfMTI4/MDAxNjI0Mjc5NzQ0Mzkz.KHbHpKO53lTkkG9PviRVlohjPsi7BnJi2GcQDObY5D0g.xSn7C8YayzYxCiXMujxtppWksY3LDvlwhOp2qlTxoHEg.PNG.bodri96/Screen_Shot_2021-06-21_at_9.48.47_PM.png?type=w773)
+
 [함수 활용 출처](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=cosmo1492&logNo=120031086789)
 
 2.
