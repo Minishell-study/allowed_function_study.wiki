@@ -1,0 +1,43 @@
+tcgetattr (tc_get_attr)
+
+int tcgetattr(int fd, struct termios *termios_p);
+
+The tcgetattr() function shall get the parameters associated with the terminal referred to by fildes(file descriptor) and store them in the termios structure referenced by termios_p. The fildes(file descriptor) argument is an open file descriptor associated with a terminal.
+
+어떤 터미널에서 open 한 결과로 이용 중인 fd 를 tcgetattr 에 인자로 보내면, 해당 fd 를 통해 그 fd 가 열린 터미널의 정보를 가져올 수 있다.
+
+이 때 가져오는 정보는 두번째 인자인 termios_p 라는 구조체에 저장된다.
+
+-----
+
+tcsetattr (TerminalControl_set_attr)
+ 
+int tcsetattr(int fd, int optional_actions,  const struct termios *termios_p);
+
+The tcsetattr() function shall set the parameters associated with the terminal referred to by the open file descriptor fildes (an open file descriptor associated with a terminal) from the termios structure referenced by termios_p as follows:
+
+어떤 터미널에서 open 한 결과로 이용 중인 fd 를 tcgetattr 에 인자로 보내면, 해당 fd 를 통해 그 fd 가 열린 터미널의 정보를 알 수 있다.
+
+해당 터미널에 필요한 요소(parameters)들을 termios_p 구조체에 있는 내용으로 셋팅한다.
+
+ >> tcgetattr() 를 통해 termios_p 정보를 가져오고, 그 정보를 이용하면 새로운 터미널에서도 tcsetattr() 를 통해 tcgetattr() 를 수행한 터미널과 동일한 형태로 터미널 셋팅이 가능하다. tcgetattr() 를 통해 정보를 가져온 뒤, 구조체 안의 속성을 변경하여 변경된 termios_p 를 이용해 tcsetattr() 하면 이 전의 터미널과 다른 셋팅의 새로운 
+
+------
+struct termios 는 어떤거지????
+
+termios : TERMinal In Out interfaces Structures
+
+https://blog.naver.com/choi125496/130034222760
+
+http://neosrtos.com/docs/posix_api/termios.html
+
+struct termios
+{
+    tcflag_t c_iflag;    /* input flags */
+    tcflag_t c_oflag;    /* output flags */
+    tcflag_t c_cflag;    /* control flags */
+    tcflag_t c_lflag;    /* local flags */
+    cc_t     c_cc[NCCS]; /* control chars */
+    speed_t  c_ispeed;   /* input speed */
+    speed_t  c_ospeed;   /* output speed */
+};
