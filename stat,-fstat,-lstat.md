@@ -28,7 +28,7 @@ int lstat(const char *filepath, struct stat *statbuf);
 ### **매개변수**<br/>
 **filepath** - stat을 얻고자 하는 파일의 경로<br/><br/>
 **statbuf** - stat을 주입받을 주소<br/><br/>
-**bf** - stat을 얻고자 하는 파일의 파일 디스크립터<br/><br/>
+**fd** - stat을 얻고자 하는 파일의 파일 디스크립터<br/><br/>
 
 ### **반환값**<br/>
 성공 시 0 리턴<br/>
