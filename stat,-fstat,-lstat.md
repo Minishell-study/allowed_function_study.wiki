@@ -43,3 +43,9 @@ int get_file_length( char *fn )
 
 }
 ```
+
+***
+
+## <추가 도움이 되는 정보들>
+[minishell 허용 함수 정리 - kchoi](https://42kchoi.tistory.com/259?category=953120)
+[터미널 제어를 통해 한 글자씩 입력 받는 getch() 만들기 (커서) - hyeonski](hyeonski.tistory.com/5)
