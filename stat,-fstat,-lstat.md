@@ -1,6 +1,6 @@
 ## <필요한 헤더>
-#include <unistd.h>
-#include <sys/stat.h>
+#include <unistd.h></b>
+#include <sys/stat.h>\n
 #include <sys/types.h>
 
 
