@@ -5,9 +5,9 @@
 
 ## <필요한 헤더>
 ```c
-#include <unistd.h><br/>
-#include <sys/stat.h><br/>
-#include <sys/types.h><br/>
+#include <unistd.h>
+#include <sys/stat.h>
+#include <sys/types.h>
 ```
 ***
 
@@ -20,9 +20,9 @@
 <br/> <br/> 
 ## <함수 원형>
 ```c
-int stat(const char *filepath, struct stat *statbuf);<br/>
-int fstat(int fd, struct stat *statbuf);<br/>
-int lstat(const char *filepath, struct stat *statbuf);<br/>
+int stat(const char *filepath, struct stat *statbuf);
+int fstat(int fd, struct stat *statbuf);
+int lstat(const char *filepath, struct stat *statbuf);
 ```
 
 ### **매개변수**<br/>
@@ -112,6 +112,7 @@ int main(int argc, char *argv[]) {
 **결과**<br/>
 ![예제 결과임](https://postfiles.pstatic.net/MjAyMTA2MjFfMTE1/MDAxNjI0Mjc3MzA2NDA0.gtkci_XrrVvH8vJNdaQkUzLwwtKFPuwWUiqLzXnXNzkg.kylI1F_tKyZBgHrqTcCj5TpLgZFciJ5qBFmL8cfzMLcg.PNG.bodri96/Screen_Shot_2021-06-21_at_9.07.40_PM.png?type=w773)
 
+![파일이 현 경로에 있지 않을 때 -> 경로 지정해주면 ㅇㅋ](https://postfiles.pstatic.net/MjAyMTA2MjFfMTQz/MDAxNjI0Mjc5MDI5NTg5.gO1-9h5sdTV1W7og99a9f7GJWos0oF0xsgCL4fopODEg.dvWRQKC_SKCf56CMJOiNNDU7GE2g_kNvCpYaNVj3Hrkg.PNG.bodri96/Screen_Shot_2021-06-21_at_9.36.49_PM.png?type=w773)
 [더 많은 예제는? 여기!](https://bubble-dev.tistory.com/entry/CC-stat2-lstat2-fstat2)
 
 ***
