@@ -32,7 +32,7 @@ int lstat(const char *filepath, struct stat *statbuf);<br/>
 
 ### **반환값**<br/>
 성공 시 0 리턴<br/>
-에러 시 -1 리턴 && errno 설정 <- ?
+에러 시 -1 리턴 && errno 설정 <- ?<br/><br/>
 이 때 각 함수의 두 번째 인자인 struct stat *statbuf의 구조
 ```c
 struct stat {
