@@ -18,6 +18,7 @@ int lstat(const char *filepath, struct stat *statbuf);<br/>
 ## <활용 예제>
 
 ### **1. stat 함수**
+[stat 함수 활용 출처](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=cosmo1492&logNo=120031086789)
 ```c
 int get_file_length( char *fn )
 
