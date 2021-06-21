@@ -20,7 +20,22 @@ The tcsetattr() function shall set the parameters associated with the terminal r
 
 해당 터미널에 필요한 요소(parameters)들을 termios_p 구조체에 있는 내용으로 셋팅한다.
 
->> tcgetattr() 를 통해 termios_p 정보를 가져오고, 그 정보를 이용하면 새로운 터미널에서도 tcsetattr() 를 통해 tcgetattr() 를 수행한 터미널과 동일한 형태로 터미널 셋팅이 가능하다. tcgetattr() 를 통해 정보를 가져온 뒤, 구조체 안의 속성을 변경하여 변경된 termios_p 를 이용해 tcsetattr() 하면 이 전의 터미널과 다른 셋팅의 새로운 
+-> tcgetattr() 를 통해 termios_p 정보를 가져온 뒤 그 정보를 이용하면 새로운 터미널에서도 tcsetattr() 를 통해 tcgetattr() 를 수행한 터미널과 동일한 형태로 셋팅된 터미널을 열 수 있다. 
+
+tcgetattr() 를 통해 정보를 가져온 뒤, 구조체 안의 속성을 변경하여 변경된 termios_p 를 이용해 tcsetattr() 하면 이 전의 터미널과 다른 셋팅의 새로운 터미널이 열린다.
+
+터미널을 생성하는 시점은 optional_actions 에 넣어준 인자에 따라 결정된다.
+
+-----
+
+optional_actions
+
+TCSANOW : 속성을 바로 변경한다.
+
+TCSADRAIN : 송신을 완료한 후 변경한다.
+
+TCSAFLUSH : 송수신 완료 후 변경한다.
+
 
 ------
 struct termios 는 어떤거지????
@@ -30,7 +45,8 @@ termios : TERMinal In Out interfaces Structures
 https://blog.naver.com/choi125496/130034222760
 
 http://neosrtos.com/docs/posix_api/termios.html
-`
+
+```
 struct termios
 {
     tcflag_t c_iflag;    /* input flags */
@@ -41,4 +57,4 @@ struct termios
     speed_t  c_ispeed;   /* input speed */
     speed_t  c_ospeed;   /* output speed */
 };
-`
+```
