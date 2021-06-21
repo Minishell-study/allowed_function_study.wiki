@@ -1,4 +1,4 @@
-tcgetattr (tc_get_attr)
+tcgetattr (tc_get_attribute)
 
 int tcgetattr(int fd, struct termios *termios_p);
 
@@ -10,7 +10,7 @@ The tcgetattr() function shall get the parameters associated with the terminal r
 
 -----
 
-tcsetattr (TerminalControl_set_attr)
+tcsetattr (TerminalControl_set_attribute)
  
 int tcsetattr(int fd, int optional_actions,  const struct termios *termios_p);
 
