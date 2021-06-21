@@ -17,7 +17,7 @@ int lstat(const char *filepath, struct stat *statbuf);<br/>
 
 ## <활용 예제>
 
-# 1. stat 함수
+### **1. stat 함수**
 ```c
 int get_file_length( char *fn )
 
