@@ -4,7 +4,40 @@
 #include <sys/types.h><br/>
 
 
+***
+
+
 ## <함수 원형>
 int stat(const char *filepath, struct stat *statbuf);<br/>
 int fstat(int fd, struct stat *statbuf);<br/>
 int lstat(const char *filepath, struct stat *statbuf);<br/>
+
+
+***
+
+## <활용 예제>
+
+```c
+int get_file_length( char *fn )
+
+{
+
+    struct stat sbuf;
+    int   len;
+
+    if( stat( fn, &sbuf ) )
+    {
+       printf("File %s stat error\n", fn );
+        len = 0;
+    }
+    else
+    {
+        printf("File size = %d\n", sbuf.st_size );
+
+        len = sbuf.st_size;
+    }
+
+    return len;
+
+}
+```
