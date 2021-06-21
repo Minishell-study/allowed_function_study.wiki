@@ -32,10 +32,25 @@ optional_actions
 
 TCSANOW : 속성을 바로 변경한다.
 
+TCSANOW : the change occurs immediately.
+
 TCSADRAIN : 송신을 완료한 후 변경한다.
+
+TCSADRAIN :   the change occurs after all output written to fd has been
+              transmitted.  This option should be used when changing
+              parameters that affect output.
+
+터미널에서 fd(디바이스?) 에 output 해야하는 것이 있다면 모두 보낸 뒤 속성 변경한다.
 
 TCSAFLUSH : 송수신 완료 후 변경한다.
 
+TCSAFLUSH :   the change occurs after all output written to the object
+              referred by fd has been transmitted, and all input that
+              has been received but not read will be discarded before
+              the change is made.
+
+터미널에서 fd(디바이스?) 에 output 을 완료하고 받은 input 이 있다면 모두 받고 속성을 변경한다.
+read 하지 않은 input 에 대해서는 속성 변경 전에 삭제한다.(무시하는걸까?)
 
 ------
 struct termios 는 어떤거지????
