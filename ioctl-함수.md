@@ -6,6 +6,8 @@ https://sunrinjuntae.tistory.com/123
 
 https://mintnlatte.tistory.com/22
 
+https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=yyg1368&logNo=60121772669
+
 -----
 
 ioctl : in/out control 의 줄임말
