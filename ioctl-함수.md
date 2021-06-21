@@ -22,6 +22,20 @@ cmd 수행할 때 필요한 인자가 있다면 뒤에 원하는대로 붙일 �
 
 cmd 가 들어갈 인자에 sys/ioctl.h 에 있는 매크로값을 넣어 헤더에 선언된 명령을 수행하는 것도 가능하다.
 
+-----
+device 를 여는게 뭐지????
+
+/dev/ 폴더에 보니 pty... / tty... 파일들이 많이 있다.
+
+pty / tty 파일은 또 뭐지 ??????
+
+tty : TeleTYpe device (like terminal)
+
+pty : Pseudo-teleTYpe device (like terminal)
+
+우리에게 허용된 함수에 isatty, ttyname, ttyslot 이 있는 것으로 보아 tty device 를 이용하는 것 같다.
+
+
 
 -----
 
