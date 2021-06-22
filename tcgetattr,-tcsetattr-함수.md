@@ -190,7 +190,7 @@ VMIN
 
 VQUIT
 
-> (034, FS, **Ctrl-\**)
+> (034, FS, **Ctrl-\\**)
 
 > Quit character (QUIT).  **Send SIGQUIT signal.**
 
