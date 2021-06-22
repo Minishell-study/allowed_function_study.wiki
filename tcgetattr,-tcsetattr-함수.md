@@ -77,6 +77,10 @@ struct termios
 -----
 termios 구조체 중 c_cc 에 들어가는 속성 중 일부는 ctrl+C, ctrl+\ 등과 같은 제어문자에 대한 처리가 가능하도록 한다.
 
+SIGINT 를 보내주도록 하는 속성에 대해서는 signal / kill  함수와 함께 연계해서 사용 가능 할 듯.
+
+[signal, kill 위키 페이지](https://github.com/Minishell-study/allowed_function_study/wiki/signal,-kill)
+
 The c_cc array defines the terminal special characters.
 The symbolic indices (initial values) and meaning are:
 
