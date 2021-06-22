@@ -15,3 +15,5 @@ cat 명령어처럼 stdin 대기 중에 ctrl+D 하면 **그 때 까지 작성된
 명령어 실행 중 ctrl + \\ 을 입력하면 ctrl + C 와 유사하나 ^\\Quit: 3 을 출력하면서 명령이 종료된다
 
 명령어 실행 중이 아닌 경우에는 아무런 일도 일어나지 않는다.
+
+![test_image](https://github.com/Minishell-study/allowed_function_study/blob/master/test1.png)
