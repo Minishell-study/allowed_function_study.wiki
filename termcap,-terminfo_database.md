@@ -25,3 +25,5 @@ http://www.xevious7.com/linux/lpg_8.html
 그런데!!!!!! new subject 에서 허용해주는 함수를 이용하면 터미널에 입력한 값을 바로바로 char * 로 바꿔주고 관리할 수 있다.
 
 이 내용은 새로운 페이지에서 ...
+
+[history 관련함수](https://github.com/Minishell-study/allowed_function_study/wiki/history-%EA%B4%80%EB%A6%AC-%ED%95%A8%EC%88%98-(readline,-rl_on_new_line,-rl_replace_line,-rl_redisplay,-add_history))
