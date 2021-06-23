@@ -55,3 +55,6 @@ void rl_redisplay (void);
 
 Change what's displayed on the screen to reflect the current contents of rl_line_buffer.
 
+# 참고 사이트
+https://tiswww.case.edu/php/chet/readline/readline.html
+
