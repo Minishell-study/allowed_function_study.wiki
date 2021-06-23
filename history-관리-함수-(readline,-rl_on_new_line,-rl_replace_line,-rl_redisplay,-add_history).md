@@ -57,4 +57,4 @@ Change what's displayed on the screen to reflect the current contents of rl_line
 
 # 참고 사이트
 https://tiswww.case.edu/php/chet/readline/readline.html
-
+http://www.math.utah.edu/docs/info/hist_2.html
