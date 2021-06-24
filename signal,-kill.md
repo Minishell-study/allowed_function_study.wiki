@@ -4,9 +4,18 @@ void signal(int sig, (void *)func);
 
 cub3D에서 mlx_hook 돌릴 때 미리 함수 돌려놓고 키 값 들어오는것 대기하는 것 처럼 
 
-ctrl+# 를 기다리면서 main 을 수행하다가 ctrl+# 이 들어오면 그 때 signal 이 작동하면서 지정해준 func 이 수행된다.
+ctrl+# 를 기다리면서 main 을 수행하다가 ctrl+# 이 들어오면 그 때 signal 이 작동하면서 sig 가 들어오고, 
 
-signal 수행이 가능한 
+이 sig 라는 int 값을 지정해준 func 에 인자로 보내면서 func이 수행된다.
+
+우리 과제에서 signal 수행 가능한 sig 값은 ctrl + C , ctrl + \\ 가 들어왔을 때 이다.
+
+-----
+# sig 매크로 값
+
+ctrl + C : SIGINT(헤더에 매크로로 지정되어있음)
+
+ctrl + \\ : SIGQUIT
 
 ------
 
