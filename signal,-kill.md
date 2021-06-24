@@ -1,12 +1,16 @@
-signal
+# signal
 
-void (*signal(int sig, void (*func)(int)))(int)
+void signal(int sig, (void *)func);
 
-ctrl+# 를 기다리면서 main 을 수행하고 ctrl+# 이 들어오면 그 때 signal 이 작동하면서 지정해준 func 이 수행된다.
+cub3D에서 mlx_hook 돌릴 때 미리 함수 돌려놓고 키 값 들어오는것 대기하는 것 처럼 
+
+ctrl+# 를 기다리면서 main 을 수행하다가 ctrl+# 이 들어오면 그 때 signal 이 작동하면서 지정해준 func 이 수행된다.
+
+signal 수행이 가능한 
 
 ------
 
-kill
+# kill
 
 int kill(pid_t pid, int sig);
 
