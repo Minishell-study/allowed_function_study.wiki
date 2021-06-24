@@ -64,3 +64,5 @@ typedef struct _hist_state {
 https://tiswww.case.edu/php/chet/readline/readline.html
 
 http://www.math.utah.edu/docs/info/hist_2.html
+
+https://man7.org/linux/man-pages/man3/readline.3.html
