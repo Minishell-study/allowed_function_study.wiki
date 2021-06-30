@@ -13,11 +13,12 @@
 -----
 # readline
        char * readline (const char *prompt);
-       프롬프트로 쓰는 문자열을 prompt 로 보내주면 현재 커서가 있는 위치의 문자 중 프롬프트 부분을 제외하고 char * 로 리턴해준다.
+       프롬프트로 쓰는 문자열을 prompt 로 보내주면 prompt 를 띄우고 read 를 대기한다. stdin 에 \n 이 들어오면 그 때 까지 입력된 문자열을 char * 로 리턴해준다.
+       이 반환값은 말록되어있으므로 사용 후 free 해줘야한다.
 
 # add_history
        void add_history (char *line);
-       readline 으로 불러온 char *line 를 인자로 넣으면 history 구조체에 추가해준다.
+       readline 으로 불러온 char *line 를 인자로 넣으면 history 구조체에 추가해준다.(히스토리 목록 마지막에 추가. 알아서 관리됨.)
        이 구조체는 <readline/history.h> 에 내장되어있다.
 
 ```
