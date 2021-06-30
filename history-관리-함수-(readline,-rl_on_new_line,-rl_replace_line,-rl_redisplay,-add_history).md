@@ -9,7 +9,7 @@
 
 -----
 # 문제 해결
-brew install readline 을 통해 리드라인 헤더를 설치하고 관련 플래그를 추가하여 컴파일해야한다.
+- brew install readline 을 통해 리드라인 헤더를 설치하고 관련 플래그를 추가하여 컴파일해야한다.
 -----
 # readline
        char * readline (const char *prompt);
