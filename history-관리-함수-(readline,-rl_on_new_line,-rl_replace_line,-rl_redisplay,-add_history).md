@@ -8,14 +8,16 @@
 1. add_history(str) 을 하면 히스토리 구조체에 str 을 추가해준다는데, 해당 구조체를 어떻게 선언하고 확인하는지 모르겟다 ㅠㅠ
 
 -----
-
+# 문제 해결
+brew install readline 을 통해 리드라인 헤더를 설치하고 관련 플래그를 추가하여 컴파일해야한다.
+-----
 # readline
        char * readline (const char *prompt);
        프롬프트로 쓰는 문자열을 prompt 로 보내주면 현재 커서가 있는 위치의 문자 중 프롬프트 부분을 제외하고 char * 로 리턴해준다.
 
 # add_history
-       void add_history (char *string);
-       readline 으로 불러온 char *string 를 인자로 넣으면 history 구조체에 추가해준다.
+       void add_history (char *line);
+       readline 으로 불러온 char *line 를 인자로 넣으면 history 구조체에 추가해준다.
        이 구조체는 <readline/history.h> 에 내장되어있다.
 
 ```
